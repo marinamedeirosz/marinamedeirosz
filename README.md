@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Marina Medeiros, full stack developer in Maceió, Brazil. Software built end to end, from the database to the app in people's hands." src="./assets/header-light.svg" width="100%">
+  <img alt="Marina Paffer, full stack developer in Maceió, Brazil. Software built end to end, from the database to the app in people's hands." src="./assets/header-light.svg" width="100%">
 </picture>
 
 <p>
